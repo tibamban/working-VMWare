@@ -1,0 +1,5 @@
+﻿__pycache__/
+.env
+*.log
+*.crt
+certs_handler_summary.csv
